@@ -1,0 +1,5 @@
+package com.banking.accountService.dto;
+
+public class AccountResponse {
+
+}
