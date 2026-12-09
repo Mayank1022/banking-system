@@ -41,26 +41,33 @@ public class AccountController {
 	public ResponseEntity<BigDecimal> getBalance(@PathVariable String accountNumber) {
 		return ResponseEntity.ok(accountService.getBalance(accountNumber));
 	}
-	
-	
+
 	@PutMapping("/{accountNumber}/block")
-	public ResponseEntity<String> blockAccount(@PathVariable String accountNumber)
-	{   
+	public ResponseEntity<String> blockAccount(@PathVariable String accountNumber) {
 		accountService.blockAccount(accountNumber);
 		return ResponseEntity.ok("Account Blocked Successfully! ");
 	}
-	
-	
+
 	/*
-	 * SAGA  Step 1
-	 * when balance is deducted, initiated by transation_serivce when transfer initiated
+	 * SAGA Step 1 when balance is deducted, initiated by transation_serivce when
+	 * transfer initiated
 	 */
-	
+
 	@PutMapping("{accountNumber}/deduct")
-	public ResponseEntity<String> deductBalance(@PathVariable String accountNumber, @RequestParam BigDecimal amount)
-	{
+	public ResponseEntity<String> deductBalance(@PathVariable String accountNumber, @RequestParam BigDecimal amount) {
 		accountService.deductBalance(accountNumber, amount);
 		return ResponseEntity.ok("Amount Deducted Successfully!");
 	}
-	
+
+	/**
+	 * SAGA Step 4 -> compensating transaction endpoint called by transaction
+	 * service in two scenerios 1: fraud detected -> undo step 1 (refund sender) 2:
+	 * transction comp -> credit receiver
+	 */
+
+	public ResponseEntity<String> creditBalance(@PathVariable String accountNumber, @RequestParam BigDecimal amount) {
+		accountService.creditAmount(accountNumber, amount);
+		return ResponseEntity.ok("Amount Credited Successfully! ");
+	}
+
 }

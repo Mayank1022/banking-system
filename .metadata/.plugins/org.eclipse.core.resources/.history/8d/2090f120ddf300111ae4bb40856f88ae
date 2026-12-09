@@ -1,0 +1,20 @@
+package com.banking.accountService.service;
+
+import java.math.BigDecimal;
+
+import com.banking.accountService.dto.AccountResponse;
+import com.banking.accountService.dto.CreateAccountRequest;
+
+public interface AccountService {
+
+	AccountResponse createAccount(CreateAccountRequest request);
+
+	AccountResponse getAccount(String accountNumber);
+
+	BigDecimal getBalance(String accountNumber);
+
+	void blockAccount(String accountNumber);
+
+	void deductBalance(String accountNumber, BigDecimal amount);
+
+}

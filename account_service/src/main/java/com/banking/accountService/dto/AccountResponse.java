@@ -7,12 +7,14 @@ import com.banking.accountService.entity.AccountStatus;
 import com.banking.accountService.entity.AccountType;
 
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.RequiredArgsConstructor;
 
 @Data
 @AllArgsConstructor
 @RequiredArgsConstructor
+@Builder
 public class AccountResponse {
 	private String id;
 
