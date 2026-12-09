@@ -1,144 +1,94 @@
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseTabs
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-1:59:56 Tab36 RenderProcessGone
-1:59:56 Microsoft.UnloadController.ClearUnloadState
-1:59:56 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-1:59:56 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-1:59:56 Microsoft.UnloadController.ClearUnloadState
-1:59:56 Browser36 Close Tab36 at 0
-1:59:56 Microsoft.Shutdown.OnWindowClosing
-1:59:56 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-1:59:56 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:59:56 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-1:59:56 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-1:59:56 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-1:59:56 Widget Closed: WebView2MinimalFrame
-1:59:56 Microsoft.UnloadController.TabStripEmpty
-1:59:56 Widget Closed: WebView2MinimalFrame
-1:59:56 Tab37 FinishNav213
-1:59:56 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:59:56 Microsoft.Shutdown.OnWindowClosing
-1:59:56 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-1:59:56 Tab37 PageLoad
-1:59:56 Microsoft.Browser_Removed
-1:59:56 Widget Closed: WebView2MinimalFrame
-1:59:56 Microsoft.Shutdown.OnWindowClosing
-1:59:56 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-1:59:56 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseAllTabs
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseTabs
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-1:59:56 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-1:59:56 Tab37 RenderProcessGone
-1:59:56 Microsoft.UnloadController.ClearUnloadState
-1:59:56 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-1:59:56 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-1:59:56 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-1:59:56 Microsoft.UnloadController.ClearUnloadState
-1:59:56 Browser37 Close Tab37 at 0
-1:59:56 Microsoft.Shutdown.OnWindowClosing
-1:59:56 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-1:59:56 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:59:56 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-1:59:56 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-1:59:56 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-1:59:56 Widget Closed: WebView2MinimalFrame
-1:59:56 Microsoft.UnloadController.TabStripEmpty
-1:59:56 Widget Closed: WebView2MinimalFrame
-1:59:56 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:59:56 Microsoft.Shutdown.OnWindowClosing
-1:59:56 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-1:59:56 Microsoft.Browser_Removed
-1:59:56 Widget Closed: WebView2MinimalFrame
-2:00:03 Memory Pressure: Moderate
-2:00:13 Memory Pressure: Moderate
-2:00:23 Memory Pressure: Moderate
-2:00:33 Memory Pressure: Moderate
-2:00:37 Tab32 StartNav214 #typed
-2:00:37 Tab32 FinishNav214
-2:00:37 Tab32 PageLoad
-2:00:43 Memory Pressure: Moderate
-2:00:53 Memory Pressure: Moderate
-2:01:03 Memory Pressure: Moderate
-2:01:13 Memory Pressure: Moderate
-2:01:23 Memory Pressure: Moderate
-2:01:33 Memory Pressure: Moderate
-2:01:43 Memory Pressure: Moderate
-2:01:47 Tab32 StartNav215 #typed
-2:01:47 Tab32 FinishNav215
-2:01:47 Tab32 PageLoad
-2:01:47 Tab32 StartNav216 #typed
-2:01:47 Tab32 FinishNav216
-2:01:47 Tab32 PageLoad
-2:01:53 Memory Pressure: Moderate
-2:02:02 Tab32 StartNav217 #typed
-2:02:02 Tab32 FinishNav217
-2:02:02 Tab32 PageLoad
-2:02:03 Memory Pressure: Moderate
-2:02:11 Tab4 StartNav218 #typed
-2:02:11 Tab4 FinishNav218
-2:02:11 Tab4 PageLoad
-2:02:13 Memory Pressure: Moderate
-2:02:20 Memory Pressure: None
-2:02:23 Tab4 StartNav219 #typed
-2:02:23 Tab4 FinishNav219
-2:02:23 Tab4 PageLoad
-2:02:26 Tab4 StartNav220 #typed
-2:02:26 Tab4 FinishNav220
-2:02:26 Tab4 PageLoad
-2:02:32 Tab4 StartNav221 #typed
-2:02:32 Tab4 FinishNav221
-2:02:32 Tab4 PageLoad
-2:02:48 Memory Pressure: Moderate
-2:02:54 Tab4 StartNav222 #typed
-2:02:54 Tab4 FinishNav222
-2:02:54 Tab4 PageLoad
-2:02:58 Memory Pressure: Moderate
-2:03:00 Memory Pressure: None
-2:03:06 Tab4 StartNav223 #typed
-2:03:06 Tab4 FinishNav223
-2:03:06 Tab4 PageLoad
-2:03:17 Tab4 StartNav224 #typed
-2:03:17 Tab4 FinishNav224
-2:03:17 Tab4 PageLoad
-2:03:20 Tab4 StartNav225 #typed
-2:03:20 Tab4 FinishNav225
-2:03:20 Tab4 PageLoad
-2:03:23 Memory Pressure: Moderate
-2:03:25 Memory Pressure: None
-2:03:33 Memory Pressure: Moderate
-2:03:43 Memory Pressure: Moderate
-2:03:45 Memory Pressure: None
-2:03:53 Memory Pressure: Moderate
-2:03:57 Memory Pressure: None
-2:04:01 Tab4 StartNav226 #typed
-2:04:01 Tab4 FinishNav226
-2:04:01 Tab4 PageLoad
-2:04:01 Memory Pressure: Moderate
-2:04:03 Memory Pressure: None
-2:04:05 Memory Pressure: Moderate
-2:04:15 Memory Pressure: Moderate
-2:04:25 Memory Pressure: Moderate
-2:04:35 Memory Pressure: Moderate
-2:04:45 Memory Pressure: Moderate
-2:04:55 Memory Pressure: Moderate
-2:04:56 Tab4 StartNav227 #typed
-2:04:56 Tab4 FinishNav227
-2:04:56 Tab4 PageLoad
-2:04:57 Tab4 StartNav228 #typed
-2:04:57 Tab4 FinishNav228
-2:04:57 Tab4 PageLoad
-2:05:05 Memory Pressure: Moderate
-2:05:15 Memory Pressure: Moderate
-2:05:25 Memory Pressure: Moderate
-2:05:35 Memory Pressure: Moderate
+3:30:13 Microsoft.UnloadController.ClearUnloadState
+3:30:13 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+3:30:13 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+3:30:13 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+3:30:13 Microsoft.UnloadController.ClearUnloadState
+3:30:13 Browser102 Close Tab102 at 0
+3:30:13 Microsoft.Shutdown.OnWindowClosing
+3:30:13 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+3:30:13 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+3:30:13 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+3:30:13 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+3:30:13 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+3:30:13 Widget Closed: WebView2MinimalFrame
+3:30:13 Microsoft.UnloadController.TabStripEmpty
+3:30:13 Widget Closed: WebView2MinimalFrame
+3:30:13 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+3:30:13 Microsoft.Shutdown.OnWindowClosing
+3:30:13 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+3:30:13 Microsoft.Browser_Removed
+3:30:13 Widget Closed: WebView2MinimalFrame
+3:30:14 Microsoft.BrowserList.AddBrowser
+3:30:14 Browser108 Insert active Tab108 at 0
+3:30:14 Tab108 StartNav559 #auto_toplevel
+3:30:14 Tab108 StartNav560 #typed
+3:30:14 Tab108 FinishNav560 ERR_ABORTED
+3:30:14 Tab108 StartNav561 #typed
+3:30:14 Tab108 FinishNav559
+3:30:14 Tab108 PageLoad
+3:30:14 Tab108 FinishNav561
+3:30:14 Tab108 PageLoad
+3:30:14 Microsoft.BrowserList.AddBrowser
+3:30:14 Browser109 Insert active Tab109 at 0
+3:30:14 Tab109 StartNav562 #auto_toplevel
+3:30:14 Tab109 StartNav563 #typed
+3:30:14 Tab109 FinishNav562
+3:30:14 Tab109 PageLoad
+3:30:14 Tab109 FinishNav563
+3:30:14 Tab109 PageLoad
+3:30:16 Tab109 StartNav564 #typed
+3:30:16 Tab109 FinishNav564
+3:30:16 Tab109 PageLoad
+3:30:18 Memory Pressure: Moderate
+3:30:27 Microsoft.Shutdown.OnWindowClosing
+3:30:27 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+3:30:27 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+3:30:27 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+3:30:27 Microsoft.Shutdown.TabStripModel.CloseTabs
+3:30:27 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+3:30:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+3:30:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+3:30:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+3:30:27 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+3:30:27 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+3:30:27 Tab109 RenderProcessGone
+3:30:27 Microsoft.UnloadController.ClearUnloadState
+3:30:27 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+3:30:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+3:30:27 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+3:30:27 Microsoft.UnloadController.ClearUnloadState
+3:30:27 Browser109 Close Tab109 at 0
+3:30:27 Microsoft.Shutdown.OnWindowClosing
+3:30:27 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+3:30:27 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+3:30:27 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+3:30:27 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+3:30:27 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+3:30:27 Widget Closed: WebView2MinimalFrame
+3:30:27 Microsoft.UnloadController.TabStripEmpty
+3:30:27 Widget Closed: WebView2MinimalFrame
+3:30:27 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+3:30:27 Microsoft.Shutdown.OnWindowClosing
+3:30:27 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+3:30:27 Microsoft.Browser_Removed
+3:30:27 Widget Closed: WebView2MinimalFrame
+3:30:28 Memory Pressure: Moderate
+3:30:38 Memory Pressure: Moderate
+3:30:48 Memory Pressure: Moderate
+3:30:58 Memory Pressure: Moderate
+3:31:08 Memory Pressure: Moderate
+3:31:18 Memory Pressure: Moderate
+3:31:28 Memory Pressure: Moderate
+3:31:38 Memory Pressure: Moderate
+3:31:48 Memory Pressure: Moderate
+3:31:58 Memory Pressure: Moderate
+3:32:08 Memory Pressure: Moderate
+3:32:18 Memory Pressure: Moderate
+3:32:28 Memory Pressure: Moderate
+3:32:38 Memory Pressure: Moderate
+3:32:48 Memory Pressure: Moderate
+3:32:58 Memory Pressure: Moderate
+3:33:08 Memory Pressure: Moderate
+3:33:18 Memory Pressure: Moderate
+3:33:28 Memory Pressure: Moderate
+3:33:38 Memory Pressure: Moderate

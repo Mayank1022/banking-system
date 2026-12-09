@@ -57,6 +57,9 @@ public class AccountServiceImpl implements AccountService {
 		return account.getBalance();
 	}
 
+	/**
+	 * called by fraud detection service via kafka
+	 */
 	@Override
 	public void blockAccount(String accountNumber) {
 		Account account = accountDetails(accountNumber);
@@ -69,6 +72,9 @@ public class AccountServiceImpl implements AccountService {
 		accountRepository.save(account);
 	}
 
+	/**
+	 * deduct balance from sender via transaction service
+	 */
 	@Override
 	public void deductBalance(String accountNumber, BigDecimal amount) {
 		Account account = accountDetails(accountNumber);
@@ -76,6 +82,8 @@ public class AccountServiceImpl implements AccountService {
 
 		if (amount.compareTo(account.getDailyTransactionLimit()) < 0 && amount.compareTo(balance) < 0) {
 			balance = balance.subtract(amount);
+			account.setBalance(balance);
+			accountRepository.save(account);
 		} else {
 			throw new RuntimeException("Please enter valid amount it exits daily transaction limit or account balance");
 		}
@@ -89,6 +97,8 @@ public class AccountServiceImpl implements AccountService {
 
 		if (amount.compareTo(account.getDailyTransactionLimit()) < 0) {
 			balance = balance.add(amount);
+			account.setBalance(balance);
+			accountRepository.save(account);
 		} else {
 			throw new RuntimeException("Your Amount exits daily transaction limit");
 		}

@@ -396,3 +396,13 @@
 {"logTime": "1209/123426", "level": "INFO", "message": "Preference changed: name=profile.last_time_password_store_metrics_reported, new_value=1796819666.348154, source=unknown"}
 {"logTime": "1209/123426", "level": "INFO", "message": "Preference changed: name=edge_wallet.passwords.password_lost_report_date, new_value=\"13441293266348529\", source=unknown"}
 {"logTime": "1209/123436", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1209/153026", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1209/153026", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1209/153026", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1209/153036", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1209/153406", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1209/155349", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1209/160309", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1209/160309", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1209/160309", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1209/160319", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}

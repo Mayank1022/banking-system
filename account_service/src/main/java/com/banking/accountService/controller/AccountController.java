@@ -64,7 +64,7 @@ public class AccountController {
 	 * service in two scenerios 1: fraud detected -> undo step 1 (refund sender) 2:
 	 * transction comp -> credit receiver
 	 */
-
+	@PutMapping("{accountNumber}/credit")
 	public ResponseEntity<String> creditBalance(@PathVariable String accountNumber, @RequestParam BigDecimal amount) {
 		accountService.creditAmount(accountNumber, amount);
 		return ResponseEntity.ok("Amount Credited Successfully! ");
