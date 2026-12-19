@@ -1,0 +1,20 @@
+package com.banking.transactionService.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+import com.banking.transactionService.service.TransactionService;
+
+import lombok.RequiredArgsConstructor;
+
+@RestController
+@RequiredArgsConstructor
+public class TransactionController 
+{
+    private final TransactionService transactionService;
+    
+    
+    
+    
+    
+    
+}

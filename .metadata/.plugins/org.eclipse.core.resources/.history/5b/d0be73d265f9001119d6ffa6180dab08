@@ -1,0 +1,9 @@
+package com.banking.transactionService.client;
+
+import org.springframework.cloud.openfeign.FeignClient;
+
+@FeignClient(name = "account.service", url ="${account.service.url}")
+public interface AccountServiceClient 
+{
+    
+}

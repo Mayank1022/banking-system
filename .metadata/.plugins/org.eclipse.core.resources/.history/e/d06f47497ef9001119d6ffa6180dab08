@@ -1,0 +1,12 @@
+package com.banking.transactionService.service;
+
+import com.banking.transactionService.dto.TransactionResponse;
+import com.banking.transactionService.dto.TransferRequest;
+
+public interface TransactionService 
+{
+    TransactionResponse transfer(TransferRequest request);
+
+
+	TransactionResponse getTransaction(String transactionId);
+}

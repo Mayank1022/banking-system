@@ -1,0 +1,55 @@
+package com.banking.transactionService.service;
+
+import java.util.UUID;
+
+import org.springframework.stereotype.Service;
+
+import com.banking.transactionService.client.AccountServiceClient;
+import com.banking.transactionService.dto.TransactionResponse;
+import com.banking.transactionService.dto.TransferRequest;
+import com.banking.transactionService.entity.Transaction;
+import com.banking.transactionService.entity.TransactionStatus;
+import com.banking.transactionService.entity.TransactionType;
+import com.banking.transactionService.repository.TransactionRepository;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@RequiredArgsConstructor
+@Slf4j
+public class TransactionServiceImpl implements TransactionService {
+	private final TransactionRepository transactionRepository;
+	private final AccountServiceClient accountServiceClient;
+
+	private static final String TRANSACTION_INITIATED_TOPIC = "transaction.initiated";
+	private static final String TRANSACTION_COMPLETED_TOPIC = "transaction.completed";
+	private static final String TRANSACTION_REFUNDED_TOPIC = "transaction.refunded";
+
+	/**
+	 * SAGA step 1 : Initiate transfer deduct from sender via feign saves
+	 * transaction as processing publish event to kafka for fraud
+	 * 
+	 */
+	@Override
+	public TransactionResponse transfer(TransferRequest request) {
+		log.info("SAGA initated transfer {} -> {}  amount {}", request.getSenderAccountNumber(),
+				request.getReceiverAccountNumber(), request.getAmount());
+
+		// SAGA step 1 -> deduct balance
+		accountServiceClient.deductBalance(request.getSenderAccountNumber(), request.getAmount());
+		
+		Transaction transaction = new Transaction();
+		transaction.setReceiverAccountNumber(request.getReceiverAccountNumber());
+		transaction.setSenderAccountNumber(request.getSenderAccountNumber());
+		transaction.setAmount(request.getAmount());
+		transaction.setType(TransactionType.TRANSFER);
+		transaction.setStatus(TransactionStatus.PROCESSING);
+		transaction.setReferenceNumber(UUID.randomUUID());
+		
+		transactionRepository.save(transaction);
+		
+		return null;
+	}
+
+}
