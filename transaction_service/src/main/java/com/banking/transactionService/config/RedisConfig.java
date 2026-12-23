@@ -1,5 +1,10 @@
 package com.banking.transactionService.config;
 
-public class RedisConfig {
+import org.springframework.context.annotation.Configuration;
 
+@Configuration
+public class RedisConfig
+{ 
+   
+   
 }

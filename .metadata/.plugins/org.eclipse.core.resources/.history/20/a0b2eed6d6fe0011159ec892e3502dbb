@@ -1,0 +1,5 @@
+package com.banking.fraudDetactionService.model;
+
+public class FraudCheckResult {
+
+}

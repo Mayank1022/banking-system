@@ -1,0 +1,10 @@
+package com.banking.fraudDetactionService.client;
+
+import java.math.BigDecimal;
+
+import org.springframework.web.bind.annotation.PathVariable;
+
+public interface AccountServiceClient 
+{
+     BigDecimal getBalance(@PathVariable String accountNumber)
+}

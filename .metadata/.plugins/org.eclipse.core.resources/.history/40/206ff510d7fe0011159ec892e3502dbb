@@ -1,0 +1,10 @@
+package com.banking.fraudDetactionService.model;
+
+import lombok.Data;
+
+@Data
+public class FraudCheckResult 
+{
+    private Boolean fraud;
+    private String reason;
+}

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: transaction-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/account_db?createDatabaseIfNotExist=true
+    username: root
+    password: mayank123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true	
+   

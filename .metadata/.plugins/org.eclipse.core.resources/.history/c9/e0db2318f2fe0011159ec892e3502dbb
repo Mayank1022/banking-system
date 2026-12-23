@@ -1,0 +1,21 @@
+package com.banking.transactionService.service;
+
+import java.util.Map;
+
+import org.springframework.messaging.handler.annotation.Payload;
+
+public class TransactionEventConsumer {
+
+	/**
+	 * consume verification.required generate otp and ask user to verify
+	 * 
+	 * @param payload
+	 */
+	public void consumeVerificationRequired(@Payload Map<String, Object> payload) {
+
+		try {
+			String transactionId = payload.get("transactionId");
+		}
+		
+	}
+}

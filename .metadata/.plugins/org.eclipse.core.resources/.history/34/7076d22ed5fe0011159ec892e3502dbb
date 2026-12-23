@@ -1,0 +1,6 @@
+package com.banking.fraudDetactionService.client;
+
+public interface AccountServiceClient 
+{
+
+}
