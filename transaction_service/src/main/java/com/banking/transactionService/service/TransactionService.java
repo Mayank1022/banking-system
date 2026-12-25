@@ -13,4 +13,6 @@ public interface TransactionService {
 	List<TransactionResponse> getTransactionHistory(String accountNumber);
 
 	TransactionResponse verifyOTP(String transactionId, String otp);
+
+	void processCleanResult(String transactionId);
 }

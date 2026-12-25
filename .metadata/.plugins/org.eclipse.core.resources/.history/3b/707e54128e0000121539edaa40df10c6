@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: fraud-detection-service
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+undefinedundefinedundefinedefinedundefinedundefinedkakfka:
+undefinedundefinedundefined        bootstrap-servers: localhost:9092
+undefinedundefinedundefined        consumer:
+undefinedundefinedundefined            group-id: account-service-group
+undefinedundefinedundefined            auto-offset-reset: earliest
+undefinedundefinedundefined            key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+undefinedundefinedundefined            value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+undefinedundefinedundefined            properties:
+undefinedundefinedundefined                spring:
+undefinedundefinedundefined                    json:
+undefinedundefinedundefined                        trusted:
+undefinedundefinedundefined                            packages: "*"
+undefinedundefinedundefined                        use:
+undefinedundefinedundefined                            type:
+undefinedundefinedundefined                                headers: false
+undefinedundefinedundefined                        value:
+undefinedundefinedundefined                            default:
+undefinedundefinedundefined                                type: java.util.hashmap
+undefinedundefinedundefined        producer:
+undefinedundefinedundefined            key-serializer: org.apache.kafka.common.serialization.StringSerialize
+undefinedundefinedundefined            value-serializer: org.springframework.kafka.support.serializer.JsonSerializer		
+
+
+server:
+  port: 8084			
+fraud:
+  max-transactions-per-minute: 5
+  suspicious-amount-multiplier: 5
+  max-balance-percentage: 0.90 

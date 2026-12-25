@@ -221,3 +221,93 @@
 2026-12-23 13:34:23.008: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-23 13:34:23.008: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-23 13:34:23.008: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 08:23:48.756: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 08:28:39.983: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 08:28:39.983: [INFO] Profiles total count: 1
+2026-12-24 08:28:39.983: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-24 08:28:39.983: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 08:28:39.983: [INFO] OnDoneLoading sync enabled: 0
+2026-12-24 08:28:39.983: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-24 08:28:39.983: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-24 08:28:39.983: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 08:31:50.652: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 08:41:16.565: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 08:41:16.565: [INFO] Profiles total count: 1
+2026-12-24 08:41:16.565: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-24 08:41:16.565: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 08:41:16.565: [INFO] OnDoneLoading sync enabled: 0
+2026-12-24 08:41:16.565: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-24 08:41:16.565: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-24 08:41:16.565: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 08:43:41.518: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 08:44:44.396: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 08:44:44.396: [INFO] Profiles total count: 1
+2026-12-24 08:44:44.396: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-24 08:44:44.396: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 08:44:44.396: [INFO] OnDoneLoading sync enabled: 0
+2026-12-24 08:44:44.396: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-24 08:44:44.396: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-24 08:44:44.396: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 11:57:37.223: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-24 16:19:48.907: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 16:19:48.907: [INFO] Profiles total count: 1
+2026-12-24 16:19:48.907: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-24 16:19:48.907: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-24 16:19:48.907: [INFO] OnDoneLoading sync enabled: 0
+2026-12-24 16:19:48.907: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-24 16:19:48.907: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-24 16:19:48.907: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 05:46:17.632: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 05:46:17.632: [INFO] Profiles total count: 1
+2026-12-25 05:46:17.632: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-25 05:46:17.632: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 05:46:17.632: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 05:46:17.632: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 05:46:17.632: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 05:46:17.632: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 16:43:03.078: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 16:45:49.043: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 16:45:49.043: [INFO] Profiles total count: 1
+2026-12-25 16:45:49.043: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-25 16:45:49.043: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 16:45:49.043: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 16:45:49.043: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 16:45:49.043: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 16:45:49.043: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 16:45:52.904: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 16:48:30.889: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 16:48:30.889: [INFO] Profiles total count: 1
+2026-12-25 16:48:30.889: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-25 16:48:30.889: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 16:48:30.889: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 16:48:30.889: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 16:48:30.889: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 16:48:30.889: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 16:48:34.006: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 16:51:23.024: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 16:51:23.024: [INFO] Profiles total count: 1
+2026-12-25 16:51:23.025: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-25 16:51:23.025: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 16:51:23.025: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 16:51:23.025: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 16:51:23.025: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 16:51:23.025: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 18:10:44.538: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 18:14:38.376: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 18:14:38.376: [INFO] Profiles total count: 1
+2026-12-25 18:14:38.376: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-25 18:14:38.376: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 18:14:38.376: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 18:14:38.376: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 18:14:38.376: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 18:14:38.376: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 18:14:38.539: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 18:18:08.024: [INFO] CurrentProfilePath: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 18:18:08.024: [INFO] Profiles total count: 1
+2026-12-25 18:18:08.024: [INFO] Profile: name=Profile 1 path=C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-25 18:18:08.024: [INFO] LastUsedProfileDir: C:\Projects\banking-system\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 18:18:08.024: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 18:18:08.024: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 18:18:08.024: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 18:18:08.024: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 18:18:08.202: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

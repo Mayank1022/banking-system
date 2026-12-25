@@ -1,0 +1,5 @@
+package com.banking.paymentService.entity;
+
+public class Payment {
+
+}

@@ -1,6 +1,0 @@
-package com.banking.transactionService.service;
-
-public interface TransactionService 
-{
-      TRa
-}
